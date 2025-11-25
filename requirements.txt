@@ -1,0 +1,27 @@
+# Minimal requirements for Noise Fingerprint (CPU only)
+# Python 3.10+
+
+# Core quantum computing
+qiskit>=2.2.0
+qiskit-aer>=0.17.0
+qiskit-ibm-runtime>=0.42.0
+
+# Scientific computing
+numpy>=1.24.0
+scipy>=1.10.0
+pandas>=2.0.0
+
+# Machine learning
+scikit-learn>=1.3.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Jupyter notebooks
+jupyter>=1.0.0
+ipykernel>=6.29.0
+notebook>=7.0.0
+
+# Utilities
+tqdm>=4.65.0
